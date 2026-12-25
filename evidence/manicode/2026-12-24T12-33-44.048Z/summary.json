@@ -1,0 +1,18 @@
+{
+ "chat_id": "2026-12-24T12-33-44.048Z",
+ "messageCount": 80,
+ "firstPrompt": "CONTINUE THE RUN. Do not stop. Set 20 todos if not done. Reboot both live JVMs on jar e7a8056e if...",
+ "variants": {
+  "user": 47,
+  "ai": 33
+ },
+ "keywordHits": {
+  "diamond": 9,
+  "pearl": 10,
+  "diamond_port": 8,
+  "pearl_port": 6
+ },
+ "excerptMessages": 80,
+ "firstTimestamp": "07:36 AM",
+ "lastTimestamp": "02:20 AM"
+}

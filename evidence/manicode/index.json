@@ -1,0 +1,92 @@
+[
+ {
+  "chat_id": "2026-12-16T08-20-21.918Z",
+  "messageCount": 344,
+  "firstPrompt": "alright i need you to pickup where you were last off on playing this pokemon game its up right no...",
+  "variants": {
+   "ai": 125,
+   "user": 219
+  },
+  "keywordHits": {
+   "diamond": 7,
+   "pearl": 9,
+   "diamond_port": 1,
+   "pearl_port": 1
+  },
+  "excerptMessages": 344,
+  "firstTimestamp": "03:21 AM",
+  "lastTimestamp": "08:47 AM"
+ },
+ {
+  "chat_id": "2026-12-20T13-53-13.192Z",
+  "messageCount": 470,
+  "firstPrompt": "continue working im afk ask no questions continue building the ram reader for diamond and pearl ,,,",
+  "variants": {
+   "ai": 156,
+   "user": 314
+  },
+  "keywordHits": {
+   "diamond": 52,
+   "pearl": 54,
+   "diamond_port": 7,
+   "pearl_port": 7
+  },
+  "excerptMessages": 470,
+  "firstTimestamp": "08:53 AM",
+  "lastTimestamp": "03:19 AM"
+ },
+ {
+  "chat_id": "2026-12-22T08-20-52.694Z",
+  "messageCount": 444,
+  "firstPrompt": "BRO I HAVE YOU PLAYING POKEMON ON MCP PORT 6060 AND 4040 CONTINUE PLAYING THE GAME USE THE READER...",
+  "variants": {
+   "user": 275,
+   "ai": 169
+  },
+  "keywordHits": {
+   "diamond": 34,
+   "pearl": 25,
+   "diamond_port": 6,
+   "pearl_port": 6
+  },
+  "excerptMessages": 444,
+  "firstTimestamp": "03:21 AM",
+  "lastTimestamp": "04:07 AM"
+ },
+ {
+  "chat_id": "2026-12-24T09-04-14.934Z",
+  "messageCount": 73,
+  "firstPrompt": "YOU ARE BFUFY YOU ARE PLAYING ON PORTS 4040 AND 6060 PLAY AND BEAT POKEMON DIMOAND AND PEARL USE ...",
+  "variants": {
+   "user": 42,
+   "ai": 31
+  },
+  "keywordHits": {
+   "diamond": 5,
+   "pearl": 8,
+   "diamond_port": 2,
+   "pearl_port": 2
+  },
+  "excerptMessages": 73,
+  "firstTimestamp": "04:04 AM",
+  "lastTimestamp": "07:27 AM"
+ },
+ {
+  "chat_id": "2026-12-24T12-33-44.048Z",
+  "messageCount": 80,
+  "firstPrompt": "CONTINUE THE RUN. Do not stop. Set 20 todos if not done. Reboot both live JVMs on jar e7a8056e if...",
+  "variants": {
+   "user": 47,
+   "ai": 33
+  },
+  "keywordHits": {
+   "diamond": 9,
+   "pearl": 10,
+   "diamond_port": 8,
+   "pearl_port": 6
+  },
+  "excerptMessages": 80,
+  "firstTimestamp": "07:36 AM",
+  "lastTimestamp": "02:20 AM"
+ }
+]

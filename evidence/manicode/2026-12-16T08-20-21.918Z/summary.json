@@ -1,0 +1,18 @@
+{
+ "chat_id": "2026-12-16T08-20-21.918Z",
+ "messageCount": 344,
+ "firstPrompt": "alright i need you to pickup where you were last off on playing this pokemon game its up right no...",
+ "variants": {
+  "ai": 125,
+  "user": 219
+ },
+ "keywordHits": {
+  "diamond": 7,
+  "pearl": 9,
+  "diamond_port": 1,
+  "pearl_port": 1
+ },
+ "excerptMessages": 344,
+ "firstTimestamp": "03:21 AM",
+ "lastTimestamp": "08:47 AM"
+}
