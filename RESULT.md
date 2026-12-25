@@ -7,7 +7,7 @@
 | Hall of Fame | 01:45 (2026-12-25) | before 01:26 (2026-12-25) |
 | Save after HOF | 01:47:43 — Twinleaf Town, Player House 2F | 01:26:28 |
 | Badges | 8 / 8 | 8 / 8 |
-| Money | 436,844 | 247,642 (at the Cynthia battle) |
+| Money | 436,844 | 260,842 (final) · 247,642 at the Cynthia battle |
 
 ## Final teams
 
@@ -22,7 +22,7 @@
 | 5 | RAPIDASH | 70 | 188/188 | Flare Blitz, Stomp, Fire Spin, Ember |
 | 6 | CHIMECHO | 63 | 184/184 | Healing Wish, Uproar, Charge Beam, Confusion |
 
-### Pearl (at its League win)
+### Pearl (final state, `evidence/logs/pearl-final-state.json` — same team as its League win)
 
 | Slot | Pokémon | Lv | HP | Moves |
 |---|---|---|---|---|
@@ -63,7 +63,9 @@ Diamond was ahead of the team Pearl won with on 5 of 6 slots (only the 6th slot,
 
 - Win GIFs: `evidence/gifs/cynthia-beat-diamond.gif`, `evidence/gifs/cynthia-beat-pearl.gif`
 - Gym 7 puzzle proof: `evidence/gifs/gym7-puzzle-solved.gif` (Snowpoint ice-sliding puzzle cleared)
-- Screenshots: `evidence/screenshots/` (Diamond post-game room, League entrance, Aaron rooms, party screens, gym puzzle, Pearl Cynthia battle)
+- Trainer cards: `evidence/screenshots/diamond-trainer-card.png`, `evidence/screenshots/pearl-trainer-card.png` — 8/8 gym badges each (Diamond ID 06968, Pearl ID 30013)
+- Final states: `evidence/logs/diamond-final-state.json`, `evidence/logs/pearl-final-state.json` (overworld, Twinleaf Town 2F, 8/8 badges)
+- Screenshots: `evidence/screenshots/` (Diamond post-game room, League entrance, Aaron rooms, party screens, gym puzzle, trainer cards, Pearl Cynthia battle)
 - Logs: `evidence/logs/e4-live.log`, `evidence/logs/action-log.jsonl`, `evidence/logs/*-state.json`
 - Saves: `evidence/saves/diamond-hof-clear.dsv`, `evidence/saves/pearl-hof-clear.dsv`
 - Chat manifest: `evidence/manicode/` (metadata + summaries of the 6 Freebuff sessions; message text not included)

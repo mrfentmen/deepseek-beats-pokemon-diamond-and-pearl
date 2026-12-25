@@ -24,6 +24,16 @@ Pearl — Champion Cynthia beaten (GIF screen recording of the run).
 
 Gym 7 (Snowpoint City / Candice) ice-sliding puzzle cleared during the run — desktop capture of the Diamond and Pearl windows (GIF).
 
+### Trainer cards — 8/8 badges (Diamond & Pearl)
+
+![Diamond — Trainer Card](evidence/screenshots/diamond-trainer-card.png)
+
+Diamond Trainer Card (live capture, 2026-12-25) — BUFFY, ID No. 06968, 8 gym badges, Pokédex 137, score 7021, play time 307:25.
+
+![Pearl — Trainer Card](evidence/screenshots/pearl-trainer-card.png)
+
+Pearl Trainer Card (live capture, 2026-12-25) — BUFFY, ID No. 30013, 8 gym badges, Pokédex 137, score 7115, play time 308:00.
+
 ### Screenshots from the run — Diamond
 
 ![Diamond post-game — Twinleaf Town 2F](evidence/screenshots/diamond-postgame-twinleaf-2f.png)
@@ -70,12 +80,14 @@ Pearl — Elite Four Aaron's room.
 |---|---|
 | [evidence/logs/e4-live.log](evidence/logs/e4-live.log) | Live Elite Four gauntlet log (8,141 lines) — every battle command, HP, move, item |
 | [evidence/logs/action-log.jsonl](evidence/logs/action-log.jsonl) | Typed action log of the dual play |
-| [evidence/logs/diamond-final-state.json](evidence/logs/diamond-final-state.json) | `get_state` after the win: team, badges, bag, money, position |
+| [evidence/logs/diamond-final-state.json](evidence/logs/diamond-final-state.json) | Final `get_state` (overworld, post-game): team, badges, bag, money, position |
+| [evidence/logs/pearl-final-state.json](evidence/logs/pearl-final-state.json) | Pearl final `get_state` (overworld, post-game): team, badges, bag, money, position |
 | [evidence/logs/pearl-cynthia-battle-state.json](evidence/logs/pearl-cynthia-battle-state.json) | `get_state` mid-Champion battle in Pearl |
 | [evidence/logs/diamond-lobby-state.json](evidence/logs/diamond-lobby-state.json) | Diamond `get_state` in the Pokémon League lobby |
 | [evidence/logs/pearl-lobby-state.json](evidence/logs/pearl-lobby-state.json) | Pearl `get_state` in the Pokémon League lobby |
 | [evidence/logs/diamond-aaron-arrival.json](evidence/logs/diamond-aaron-arrival.json) | `get_state` on arriving in the League Aaron room, Diamond — 8 badges |
 | [evidence/logs/pearl-aaron-arrival.json](evidence/logs/pearl-aaron-arrival.json) | `get_state` on arriving in the League Aaron room, Pearl — 8 badges |
+| [evidence/screenshots/diamond-trainer-card.png](evidence/screenshots/diamond-trainer-card.png), [evidence/screenshots/pearl-trainer-card.png](evidence/screenshots/pearl-trainer-card.png) | Trainer Cards — BUFFY, 8/8 badges in both games |
 | [evidence/gifs/](evidence/gifs/) | Champion Cynthia win GIFs (Diamond, Pearl) |
 | [evidence/saves/diamond-hof-clear.dsv](evidence/saves/diamond-hof-clear.dsv) | Diamond save after the Hall of Fame (2026-12-25 01:47) |
 | [evidence/saves/pearl-hof-clear.dsv](evidence/saves/pearl-hof-clear.dsv) | Pearl save after the Hall of Fame (2026-12-25 01:26) |

@@ -11,6 +11,8 @@
 - **Publish** — fresh private repo pushed: https://github.com/mrfentmen/deepseek-beats-pokemon-diamond-and-pearl (docs, evidence, saves, screenshots, GIFs, manicode chat manifest; message excerpts are not included).
 - **Gym 7 proof** — desktop GIF of the Snowpoint Gym (Candice) ice-sliding puzzle being cleared added as `evidence/gifs/gym7-puzzle-solved.gif` and embedded in the README.
 - **Other-game cleanup** — removed references to other Pokémon games from docs and reader notes; history rebuilt as a single clean commit.
+- **Trainer cards** — live Trainer Card screenshots for both games (8/8 badges each) added: `evidence/screenshots/diamond-trainer-card.png`, `evidence/screenshots/pearl-trainer-card.png`.
+- **Final states** — final overworld `get_state` JSONs for both games added: `evidence/logs/diamond-final-state.json`, `evidence/logs/pearl-final-state.json`; `.dsv` saves verified identical to the live saves (SHA-256).
 
 ## 2026-12-24
 - Dual play continued; both games through Victory Road to the Pokémon League.
